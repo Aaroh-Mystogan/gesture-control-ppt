@@ -1,0 +1,3 @@
+motion model: models/motion.joblib (mlp), classes [np.str_('none'), np.str_('swipe_left'), np.str_('swipe_right'), np.str_('zoom_in'), np.str_('zoom_out')]
+gate: threshold 0.8, confirm 0.15s, cooldown 1.0s, pose gate OFF (no pose model)
+actions: {'swipe_left': 'next', 'swipe_right': 'prev', 'zoom_in': 'zoom_in', 'zoom_out': 'zoom_out'}
