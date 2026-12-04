@@ -1,0 +1,21 @@
+# Python / tooling
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Public datasets: download separately (see README), not redistributed here
+data/
+
+# PRIVATE: videos/landmarks of real people (consent covers the project only)
+recordings/
+own_data/
+logs/debug_sessions/
+
+# Dataset clips/images dumped for debugging (dataset licences)
+debug/*.mp4
+debug/hagrid_*
+
+# Local tooling
+make_history.py
+publish_to_github.bat
