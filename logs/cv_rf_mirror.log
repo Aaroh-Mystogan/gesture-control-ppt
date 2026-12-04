@@ -1,0 +1,38 @@
+motion: 7197 samples, classes {'none': 4865, 'swipe_left': 589, 'swipe_right': 580, 'zoom_in': 582, 'zoom_out': 581}, model rf +mirror
+5-fold CV grouped by subject (50 subjects)
+  fold 1: macro F1 0.719
+  fold 2: macro F1 0.656
+  fold 3: macro F1 0.723
+  fold 4: macro F1 0.734
+  fold 5: macro F1 0.720
+
+===== cross-validation (out-of-fold, unseen subjects) =====
+              precision    recall  f1-score   support
+
+        none      0.852     0.949     0.898      4865
+  swipe_left      0.756     0.574     0.653       589
+ swipe_right      0.865     0.586     0.699       580
+     zoom_in      0.695     0.596     0.642       582
+    zoom_out      0.779     0.587     0.669       581
+
+    accuracy                          0.832      7197
+   macro avg      0.789     0.659     0.712      7197
+weighted avg      0.827     0.832     0.823      7197
+
+confusion matrix (rows = true): ['none', 'swipe_left', 'swipe_right', 'zoom_in', 'zoom_out']
+[[4619   90   27   76   53]
+ [ 226  338    6    7   12]
+ [ 212   13  340    8    7]
+ [ 195    5   10  347   25]
+ [ 168    1   10   61  341]]
+macro F1: 0.712
+
+ thresh  gesture recall  false-fire rate
+   0.50           40.5%             2.1%
+   0.60           29.2%             0.9%
+   0.70           18.3%             0.2%
+   0.80            8.4%             0.1%
+   0.90            1.4%             0.0%
+   0.95            0.1%             0.0%
+
+final model trained on all 7197 samples -> models/candidates/w1.5_rf_mirror.joblib

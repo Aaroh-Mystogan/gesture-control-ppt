@@ -1,0 +1,38 @@
+motion: 7197 samples, classes {'none': 4865, 'swipe_left': 589, 'swipe_right': 580, 'zoom_in': 582, 'zoom_out': 581}, model mlp +mirror
+5-fold CV grouped by subject (50 subjects)
+  fold 1: macro F1 0.733
+  fold 2: macro F1 0.604
+  fold 3: macro F1 0.714
+  fold 4: macro F1 0.721
+  fold 5: macro F1 0.689
+
+===== cross-validation (out-of-fold, unseen subjects) =====
+              precision    recall  f1-score   support
+
+        none      0.871     0.932     0.900      4865
+  swipe_left      0.695     0.579     0.631       589
+ swipe_right      0.729     0.631     0.677       580
+     zoom_in      0.653     0.584     0.617       582
+    zoom_out      0.727     0.597     0.656       581
+
+    accuracy                          0.823      7197
+   macro avg      0.735     0.665     0.696      7197
+weighted avg      0.816     0.823     0.817      7197
+
+confusion matrix (rows = true): ['none', 'swipe_left', 'swipe_right', 'zoom_in', 'zoom_out']
+[[4532  116   74   83   60]
+ [ 198  341   23    7   20]
+ [ 162   15  366   26   11]
+ [ 167   11   25  340   39]
+ [ 147    8   14   65  347]]
+macro F1: 0.696
+
+ thresh  gesture recall  false-fire rate
+   0.50           59.2%             6.4%
+   0.60           57.9%             5.1%
+   0.70           55.9%             4.4%
+   0.80           53.0%             3.2%
+   0.90           47.4%             2.4%
+   0.95           43.0%             1.8%
+
+final model trained on all 7197 samples -> models/candidates/w1.5_mlp_mirror.joblib
