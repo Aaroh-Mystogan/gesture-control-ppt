@@ -1,0 +1,30 @@
+merged 6 shards -> C:\Projects\gesture control for ppt\data\hagrid_pose.npz (144215 crops)
+
+label          crops  detected    rate  users
+thumb_left     27721     25593   92.3%   6945
+thumb_right    28536     26137   91.6%   7420
+ok             27999     27023   96.5%   7256
+fist           27759     23073   83.1%   7289
+none           32200     29750   92.4%   7507
+ALL           144215    131576   91.2%  17434
+
+none by source (crops, detected, rate):
+  call                 1700   1603  94.3%
+  dislike_upright      1700   1560  91.8%
+  four                 1700   1626  95.6%
+  like_upright         1700   1590  93.5%
+  mute                 1700   1564  92.0%
+  no_gesture           5000   4002  80.0%
+  one                  1700   1593  93.7%
+  palm                 1700   1675  98.5%
+  peace                1700   1598  94.0%
+  peace_inverted       1700   1625  95.6%
+  rock                 1700   1568  92.2%
+  stop                 1700   1665  97.9%
+  stop_inverted        1700   1607  94.5%
+  three                1700   1593  93.7%
+  three2               1700   1663  97.8%
+  two_up               1700   1625  95.6%
+  two_up_inverted      1700   1593  93.7%
+
+unique user_ids: 17915 total, 17434 with a detected hand; crops with 2 hands found: 0.8%
