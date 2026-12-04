@@ -1,0 +1,11 @@
+200 videos, hand detected in 80.5% of 800489 frames
+segments with usable windows:
+  hard_negative   3400 /  3418
+  none             709 /  1431
+  swipe_left       199 /   200
+  swipe_right      200 /   200
+  zoom_in          199 /   200
+  zoom_out         198 /   200
+samples per class: {'none': 5378, 'swipe_left': 591, 'swipe_right': 592, 'zoom_in': 591, 'zoom_out': 586} total 7738
+feature version 3, 302 features per sample
+saved -> C:\Projects\gesture control for ppt\data\motion_all.npz
