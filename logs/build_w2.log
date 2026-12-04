@@ -1,0 +1,11 @@
+200 videos, hand detected in 80.5% of 800489 frames
+segments with usable windows:
+  hard_negative   3264 /  3418
+  none             440 /  1431
+  swipe_left       187 /   200
+  swipe_right      184 /   200
+  zoom_in          184 /   200
+  zoom_out         182 /   200
+samples per class: {'none': 4452, 'swipe_left': 543, 'swipe_right': 537, 'zoom_in': 535, 'zoom_out': 533} total 6600
+feature version 3, window 2.0s, 554 features per sample
+saved -> data/motion_all_w2.npz
