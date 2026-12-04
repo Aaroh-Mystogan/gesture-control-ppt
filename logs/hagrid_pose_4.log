@@ -1,0 +1,13 @@
+shard 4/6: 2000/24036  93.5% detected  81.8 ms/crop  eta 30.0 min
+shard 4/6: 4000/24036  92.7% detected  80.7 ms/crop  eta 26.9 min
+shard 4/6: 6000/24036  91.2% detected  79.9 ms/crop  eta 24.0 min
+shard 4/6: 8000/24036  89.1% detected  78.5 ms/crop  eta 21.0 min
+shard 4/6: 10000/24036  87.9% detected  77.8 ms/crop  eta 18.2 min
+shard 4/6: 12000/24036  88.8% detected  79.0 ms/crop  eta 15.8 min
+shard 4/6: 14000/24036  89.2% detected  79.3 ms/crop  eta 13.3 min
+shard 4/6: 16000/24036  89.1% detected  79.5 ms/crop  eta 10.6 min
+shard 4/6: 18000/24036  89.7% detected  80.2 ms/crop  eta 8.1 min
+shard 4/6: 20000/24036  90.4% detected  80.6 ms/crop  eta 5.4 min
+shard 4/6: 22000/24036  90.9% detected  80.8 ms/crop  eta 2.7 min
+shard 4/6: 24000/24036  91.2% detected  81.3 ms/crop  eta 0.0 min
+shard 4/6: 24036 crops, 91.3% detected, 32.6 min -> C:\Projects\gesture control for ppt\data\hagrid_pose\shard_04of06.npz
