@@ -1,0 +1,38 @@
+motion: 7197 samples, classes {'none': 4865, 'swipe_left': 589, 'swipe_right': 580, 'zoom_in': 582, 'zoom_out': 581}, model ensemble
+5-fold CV grouped by subject (50 subjects)
+  fold 1: macro F1 0.748
+  fold 2: macro F1 0.614
+  fold 3: macro F1 0.741
+  fold 4: macro F1 0.733
+  fold 5: macro F1 0.724
+
+===== cross-validation (out-of-fold, unseen subjects) =====
+              precision    recall  f1-score   support
+
+        none      0.850     0.972     0.907      4865
+  swipe_left      0.910     0.516     0.659       589
+ swipe_right      0.844     0.617     0.713       580
+     zoom_in      0.714     0.562     0.629       582
+    zoom_out      0.801     0.577     0.671       581
+
+    accuracy                          0.841      7197
+   macro avg      0.824     0.649     0.716      7197
+weighted avg      0.840     0.841     0.830      7197
+
+confusion matrix (rows = true): ['none', 'swipe_left', 'swipe_right', 'zoom_in', 'zoom_out']
+[[4731   24   26   52   32]
+ [ 261  304    9    6    9]
+ [ 193    3  358   17    9]
+ [ 205    0   17  327   33]
+ [ 173    3   14   56  335]]
+macro F1: 0.716
+
+ thresh  gesture recall  false-fire rate
+   0.50           51.5%             1.8%
+   0.60           45.8%             1.2%
+   0.70           38.6%             0.7%
+   0.80           27.4%             0.3%
+   0.90           11.9%             0.1%
+   0.95            3.5%             0.0%
+
+final model trained on all 7197 samples -> models/candidates/w1.5_ens_lgbm.joblib
