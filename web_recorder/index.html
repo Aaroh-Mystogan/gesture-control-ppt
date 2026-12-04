@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gesture Recorder - slide control study</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+
+<!-- 1. Welcome + instructions -->
+<section id="s-intro" class="card">
+  <h1>Gesture Recorder</h1>
+  <p class="lead">Thanks for helping! We're building a system that changes PowerPoint slides and writes on them
+    when you show a hand sign to the webcam - while ignoring the normal hand movements you make when you talk.
+    This page records you showing the signs so we can test it.</p>
+
+  <h2>What happens</h2>
+  <ol class="steps">
+    <li>Enter your name, where you are, and which device you're using.</li>
+    <li>Check the camera: you'll see your hand's tracking points (dots and lines) on screen.</li>
+    <li>Record for about 4 minutes: <b>talk about anything</b>, as if you were presenting. When a sign appears
+      at the top of the screen, <b>make that sign and hold it</b> until the bar runs out, then carry on talking.</li>
+    <li>At the end, save the recording (cloud upload is coming soon).</li>
+  </ol>
+
+  <h2>The signs</h2>
+  <div class="signs" id="sign-cards"></div>
+  <p class="note">Any other hand shape does nothing. For <b>next / previous</b> your thumb must point to the <b>side</b>.</p>
+
+  <h2>Tips for a good recording</h2>
+  <ul class="tips">
+    <li>Stand or sit about <b>1-2 m</b> from the camera, upper body in view, like a presenter.</li>
+    <li>Keep the signing hand <b>fully visible</b> (fingers not cut off at the edge).</li>
+    <li>Good light on your face and hands; avoid a bright window behind you.</li>
+    <li>Phone: prop it up (landscape is best) using the <b>front camera</b>.</li>
+    <li>Only video is recorded - <b>no sound</b>.</li>
+  </ul>
+
+  <label class="check"><input type="checkbox" id="consent"> I have signed the consent form for this study.</label>
+  <button id="b-intro" class="primary" disabled>Continue</button>
+</section>
+
+<!-- 2. Details -->
+<section id="s-form" class="card hidden">
+  <h1>About this recording</h1>
+  <form id="f-details" autocomplete="off">
+    <label>Your name <input id="f-name" required maxlength="60" placeholder="First and last name"></label>
+
+    <fieldset><legend>Where is this video being shot?</legend>
+      <label class="opt"><input type="radio" name="location" value="indoor" required> Inside (a room)</label>
+      <label class="opt"><input type="radio" name="location" value="outdoor"> Outside</label>
+    </fieldset>
+    <label>Place name <span class="muted">(e.g. "dorm room", "library 2nd floor", "campus lawn")</span>
+      <input id="f-place" maxlength="60" required></label>
+
+    <fieldset><legend>Which device are you recording with?</legend>
+      <label class="opt"><input type="radio" name="device" value="laptop" required> Laptop</label>
+      <label class="opt"><input type="radio" name="device" value="phone"> Phone</label>
+    </fieldset>
+
+    <fieldset><legend>Which hand will you sign with?</legend>
+      <label class="opt"><input type="radio" name="hand" value="right" checked> Right</label>
+      <label class="opt"><input type="radio" name="hand" value="left"> Left</label>
+    </fieldset>
+
+    <label id="code-row" class="hidden">Access code <span class="muted">(from the researchers - it's in the link they sent you)</span>
+      <input id="f-code" maxlength="40" autocapitalize="off" autocomplete="off"></label>
+    <p id="form-error" class="error hidden"></p>
+
+    <details class="more"><summary>More options</summary>
+      <label>Lighting
+        <select id="f-light">
+          <option value="">- not sure -</option><option>daylight</option><option>indoor lights</option>
+          <option>dim</option><option>backlit (light behind me)</option><option>mixed</option>
+        </select></label>
+      <label>Session type
+        <select id="f-mode">
+          <option value="gestures">Signs + talking (default)</option>
+          <option value="talk">Talking only, no signs (3 min)</option>
+        </select></label>
+      <label>Repeats per sign <input id="f-reps" type="number" min="1" max="6" value="3"></label>
+    </details>
+
+    <div class="row">
+      <button type="button" id="b-form-back">Back</button>
+      <button type="submit" class="primary">Continue to camera</button>
+    </div>
+  </form>
+</section>
+
+<!-- 3 + 4. Camera check and recording -->
+<section id="s-cam" class="hidden">
+  <div id="stage">
+    <div id="mirror">
+      <video id="video" playsinline muted autoplay></video>
+      <canvas id="overlay"></canvas>
+    </div>
+    <div id="prompt" class="hidden">
+      <div id="prompt-icon"></div>
+      <div><div id="prompt-word"></div><div id="prompt-how"></div></div>
+      <div id="prompt-bar"><div></div></div>
+    </div>
+    <div id="talk-hint" class="hidden">Keep talking naturally...</div>
+    <div id="pen-badge">PEN OFF (OK sign to start)</div>
+    <div id="hold" class="hidden"><div id="hold-fill"></div><span id="hold-text"></span></div>
+    <div id="readout" class="hidden"><div id="r-guess"></div><div id="r-thumb"></div><div id="r-fingers"></div></div>
+    <div id="nohand" class="hidden">MediaPipe: no hand</div>
+    <div id="rec" class="hidden"><span class="dot"></span><span id="rec-time">0:00</span><span id="rec-left"></span></div>
+    <div id="status"></div>
+  </div>
+  <div id="cam-controls">
+    <p id="cam-help">Camera check: show your hand and try the signs - the dots should follow your fingers.
+      Practise <b>PEN ON</b> (hold 👌 2 s), then <b>WRITE</b> with ☝️, then <b>PEN OFF</b> (hold ✊ 2 s).</p>
+    <div class="row">
+      <button id="b-cam-back">Back</button>
+      <button id="b-start" class="primary" disabled>Start recording</button>
+      <button id="b-missed" class="hidden">I missed that sign</button>
+      <button id="b-stop" class="danger hidden">Stop</button>
+    </div>
+  </div>
+</section>
+
+<!-- 5. Done -->
+<section id="s-done" class="card hidden">
+  <h1>Done - thank you!</h1>
+  <p id="done-summary"></p>
+  <div id="upload-box" class="hidden">
+    <div id="up-bar"><div id="up-fill"></div></div>
+  </div>
+  <p class="note" id="upload-note">Cloud upload isn't connected yet. Please <b>download both files</b> and send
+    them to the researchers.</p>
+  <div class="row">
+    <button id="b-upload" class="primary hidden">Upload again</button>
+    <button id="b-dl-video">Download video</button>
+    <button id="b-dl-data">Download data (JSON)</button>
+  </div>
+  <div class="row"><button id="b-again">Record another session</button></div>
+</section>
+
+</main>
+<script type="module" src="app.js?v=2"></script>
+</body>
+</html>
