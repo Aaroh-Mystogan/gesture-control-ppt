@@ -1,0 +1,38 @@
+motion: 7197 samples, classes {'none': 4865, 'swipe_left': 589, 'swipe_right': 580, 'zoom_in': 582, 'zoom_out': 581}, model hgb
+5-fold CV grouped by subject (50 subjects)
+  fold 1: macro F1 0.710
+  fold 2: macro F1 0.558
+  fold 3: macro F1 0.725
+  fold 4: macro F1 0.697
+  fold 5: macro F1 0.696
+
+===== cross-validation (out-of-fold, unseen subjects) =====
+              precision    recall  f1-score   support
+
+        none      0.830     0.978     0.898      4865
+  swipe_left      0.906     0.441     0.594       589
+ swipe_right      0.859     0.567     0.683       580
+     zoom_in      0.739     0.507     0.601       582
+    zoom_out      0.785     0.535     0.637       581
+
+    accuracy                          0.827      7197
+   macro avg      0.824     0.606     0.683      7197
+weighted avg      0.828     0.827     0.811      7197
+
+confusion matrix (rows = true): ['none', 'swipe_left', 'swipe_right', 'zoom_in', 'zoom_out']
+[[4758   15   22   34   36]
+ [ 309  260    4    6   10]
+ [ 216    8  329   13   14]
+ [ 242    3   17  295   25]
+ [ 207    1   11   51  311]]
+macro F1: 0.683
+
+ thresh  gesture recall  false-fire rate
+   0.50           50.5%             2.1%
+   0.60           48.1%             1.6%
+   0.70           44.5%             1.2%
+   0.80           41.0%             0.9%
+   0.90           35.2%             0.6%
+   0.95           29.1%             0.3%
+
+final model trained on all 7197 samples -> models/candidates/w1.5_hgb.joblib
