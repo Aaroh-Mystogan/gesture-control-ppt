@@ -1,0 +1,38 @@
+motion: 7197 samples, classes {'none': 4865, 'swipe_left': 589, 'swipe_right': 580, 'zoom_in': 582, 'zoom_out': 581}, model cnn
+5-fold CV grouped by subject (50 subjects)
+  fold 1: macro F1 0.808
+  fold 2: macro F1 0.742
+  fold 3: macro F1 0.841
+  fold 4: macro F1 0.843
+  fold 5: macro F1 0.822
+
+===== cross-validation (out-of-fold, unseen subjects) =====
+              precision    recall  f1-score   support
+
+        none      0.926     0.949     0.938      4865
+  swipe_left      0.828     0.776     0.801       589
+ swipe_right      0.853     0.800     0.826       580
+     zoom_in      0.727     0.754     0.740       582
+    zoom_out      0.811     0.714     0.759       581
+
+    accuracy                          0.888      7197
+   macro avg      0.829     0.799     0.813      7197
+weighted avg      0.887     0.888     0.887      7197
+
+confusion matrix (rows = true): ['none', 'swipe_left', 'swipe_right', 'zoom_in', 'zoom_out']
+[[4618   78   52   76   41]
+ [ 115  457   12    4    1]
+ [  93   14  464    3    6]
+ [  87    1    6  439   49]
+ [  72    2   10   82  415]]
+macro F1: 0.813
+
+ thresh  gesture recall  false-fire rate
+   0.50           73.0%             3.6%
+   0.60           69.9%             2.5%
+   0.70           66.2%             1.8%
+   0.80           61.0%             1.3%
+   0.90           51.5%             0.9%
+   0.95           41.0%             0.6%
+
+final model trained on all 7197 samples -> models/candidates/w1.5_cnn.joblib
