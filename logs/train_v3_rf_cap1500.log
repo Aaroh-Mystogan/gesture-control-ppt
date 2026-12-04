@@ -1,0 +1,38 @@
+motion: 7738 samples, classes {str(c): int(n) for c, n in zip(*np.unique(y, return_counts=True))}
+5-fold CV grouped by subject (50 subjects)
+  fold 1: macro F1 0.677
+  fold 2: macro F1 0.675
+  fold 3: macro F1 0.618
+  fold 4: macro F1 0.701
+  fold 5: macro F1 0.702
+
+===== cross-validation (out-of-fold, unseen subjects) =====
+              precision    recall  f1-score   support
+
+        none      0.908     0.870     0.889      5378
+  swipe_left      0.569     0.611     0.589       591
+ swipe_right      0.728     0.650     0.687       592
+     zoom_in      0.563     0.695     0.622       591
+    zoom_out      0.538     0.637     0.583       586
+
+    accuracy                          0.802      7738
+   macro avg      0.661     0.693     0.674      7738
+weighted avg      0.814     0.802     0.807      7738
+
+confusion matrix (rows = true): [np.str_('none'), np.str_('swipe_left'), np.str_('swipe_right'), np.str_('zoom_in'), np.str_('zoom_out')]
+[[4678  224   84  209  183]
+ [ 164  361   11   16   39]
+ [ 131   27  385   15   34]
+ [  85   12   19  411   64]
+ [  93   11   30   79  373]]
+macro F1: 0.674
+
+ thresh  gesture recall  false-fire rate
+   0.50           46.2%             3.3%
+   0.60           36.7%             1.7%
+   0.70           26.1%             0.8%
+   0.80           16.1%             0.3%
+   0.90            7.6%             0.0%
+   0.95            4.0%             0.0%
+
+final model trained on all 7738 samples -> models/candidates/motion_v3_rf_cap1500.joblib
