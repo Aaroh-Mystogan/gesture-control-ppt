@@ -1,0 +1,18 @@
+{
+ "chosen": "mlp_128_64",
+ "models": {
+  "mlp_128_64": {
+   "macro_f1_heldout_people": 0.9489061265483452,
+   "recall": {
+    "none": 0.9749600426212041,
+    "next": 0.9542459047260403,
+    "prev": 0.9831675592960979,
+    "ok": 0.9747206448067411,
+    "write": 0.8833819241982507,
+    "fist": 0.9560111039931668
+   },
+   "fit_s": 274.3
+  }
+ },
+ "own_people": "prashil-kundaria,bhoomika-narasimhulu,sushruth-rao,devdatta-patil"
+}
