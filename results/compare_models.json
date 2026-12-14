@@ -1,0 +1,1714 @@
+{
+ "val_people": "prashil-kundaria,bhoomika-narasimhulu,sushruth-rao,devdatta-patil",
+ "test_people": "aaroh-verma,jaypal-patel,kshiteesh-bharadwaj",
+ "conf_grid": {
+  "0.5": {
+   "score": -1.064452857794008
+  },
+  "0.6": {
+   "score": -1.0359068633359165
+  },
+  "0.7": {
+   "score": -1.0609068633359167
+  },
+  "0.8": {
+   "score": -1.089452857794008
+  },
+  "0.9": {
+   "score": -1.1179988522520996
+  },
+  "0.95": {
+   "score": -1.1179988522520996
+  },
+  "0.98": {
+   "score": -1.175090841168283
+  }
+ },
+ "rules": {
+  "per_session": [
+   {
+    "session": "20261128-222135_aaroh-verma",
+    "person": "aaroh-verma",
+    "duration_s": 230.3505,
+    "prompts_total": 15,
+    "prompts_used": 15,
+    "prompts_skipped": [],
+    "frame": {
+     "prev": {
+      "frames": 106,
+      "hit": 57,
+      "no_hand": 0,
+      "seen": {
+       "write": 13,
+       "none": 13,
+       "prev": 57,
+       "fist": 23
+      }
+     },
+     "pen_on": {
+      "frames": 151,
+      "hit": 111,
+      "no_hand": 0,
+      "seen": {
+       "none": 24,
+       "write": 2,
+       "ok": 111,
+       "fist": 14
+      }
+     },
+     "next": {
+      "frames": 105,
+      "hit": 62,
+      "no_hand": 0,
+      "seen": {
+       "none": 11,
+       "write": 15,
+       "fist": 17,
+       "next": 62
+      }
+     },
+     "pen_off": {
+      "frames": 149,
+      "hit": 117,
+      "no_hand": 0,
+      "seen": {
+       "none": 14,
+       "fist": 117,
+       "write": 18
+      }
+     },
+     "write": {
+      "frames": 194,
+      "hit": 157,
+      "no_hand": 1,
+      "seen": {
+       "none": 24,
+       "write": 157,
+       "fist": 12
+      }
+     },
+     "talking": {
+      "frames_with_hand": 2146,
+      "shape_seen": 1235,
+      "by_shape": {
+       "prev": 20,
+       "next": 6,
+       "fist": 564,
+       "write": 585,
+       "ok": 60
+      }
+     }
+    },
+    "event": {
+     "prompts": {
+      "prev": {
+       "n": 3,
+       "ok": 3,
+       "wrong_action": 0,
+       "latency_s": [
+        2.68,
+        2.43,
+        2.57
+       ]
+      },
+      "pen_on": {
+       "n": 3,
+       "ok": 3,
+       "wrong_action": 0,
+       "latency_s": [
+        3.55,
+        3.75,
+        3.67
+       ]
+      },
+      "next": {
+       "n": 3,
+       "ok": 3,
+       "wrong_action": 0,
+       "latency_s": [
+        2.69,
+        2.19,
+        2.4
+       ]
+      },
+      "pen_off": {
+       "n": 3,
+       "ok": 3,
+       "wrong_action": 0,
+       "latency_s": [
+        3.7,
+        3.47,
+        3.29
+       ]
+      },
+      "write": {
+       "n": 3,
+       "ok": 3,
+       "wrong_action": 0,
+       "latency_s": [
+        2.15,
+        0.28,
+        1.77
+       ]
+      }
+     },
+     "false_triggers": {
+      "pen_off": [
+       [
+        14.19,
+        "pen_on"
+       ]
+      ],
+      "pen_on": [
+       [
+        21.71,
+        "pen_off_erase"
+       ],
+       [
+        40.61,
+        "pen_off_erase"
+       ],
+       [
+        76.06,
+        "pen_off_erase"
+       ],
+       [
+        106.36,
+        "pen_off_erase"
+       ]
+      ]
+     }
+    },
+    "talk_s": 143.3336014617369
+   },
+   {
+    "session": "20261129-001318_kshiteesh-bharadwaj",
+    "person": "kshiteesh-bharadwaj",
+    "duration_s": 465.029,
+    "prompts_total": 30,
+    "prompts_used": 30,
+    "prompts_skipped": [],
+    "frame": {
+     "pen_on": {
+      "frames": 594,
+      "hit": 379,
+      "no_hand": 145,
+      "seen": {
+       "none": 70,
+       "ok": 379
+      }
+     },
+     "next": {
+      "frames": 415,
+      "hit": 183,
+      "no_hand": 85,
+      "seen": {
+       "fist": 95,
+       "none": 37,
+       "next": 183,
+       "ok": 10,
+       "write": 5
+      }
+     },
+     "pen_off": {
+      "frames": 594,
+      "hit": 468,
+      "no_hand": 90,
+      "seen": {
+       "none": 22,
+       "fist": 468,
+       "next": 2,
+       "write": 12
+      }
+     },
+     "prev": {
+      "frames": 415,
+      "hit": 266,
+      "no_hand": 30,
+      "seen": {
+       "none": 69,
+       "next": 2,
+       "write": 14,
+       "prev": 266,
+       "ok": 11,
+       "fist": 23
+      }
+     },
+     "write": {
+      "frames": 774,
+      "hit": 635,
+      "no_hand": 43,
+      "seen": {
+       "next": 2,
+       "none": 73,
+       "write": 635,
+       "fist": 21
+      }
+     },
+     "talking": {
+      "frames_with_hand": 5038,
+      "shape_seen": 3422,
+      "by_shape": {
+       "prev": 80,
+       "next": 452,
+       "fist": 697,
+       "write": 1517,
+       "ok": 676
+      }
+     }
+    },
+    "event": {
+     "prompts": {
+      "pen_on": {
+       "n": 6,
+       "ok": 5,
+       "wrong_action": 0,
+       "latency_s": [
+        4.23,
+        3.24,
+        3.49,
+        3.38,
+        3.15
+       ]
+      },
+      "next": {
+       "n": 6,
+       "ok": 5,
+       "wrong_action": 0,
+       "latency_s": [
+        3.18,
+        3.05,
+        2.2,
+        2.65,
+        1.94
+       ]
+      },
+      "pen_off": {
+       "n": 6,
+       "ok": 6,
+       "wrong_action": 0,
+       "latency_s": [
+        3.99,
+        3.53,
+        3.18,
+        3.43,
+        3.22,
+        3.23
+       ]
+      },
+      "prev": {
+       "n": 6,
+       "ok": 6,
+       "wrong_action": 0,
+       "latency_s": [
+        2.77,
+        2.3,
+        2.1,
+        2.65,
+        2.08,
+        2.27
+       ]
+      },
+      "write": {
+       "n": 6,
+       "ok": 6,
+       "wrong_action": 0,
+       "latency_s": [
+        1.75,
+        0.01,
+        1.4,
+        1.27,
+        1.34,
+        2.92
+       ]
+      }
+     },
+     "false_triggers": {
+      "pen_off": [
+       [
+        105.25,
+        "pen_on"
+       ],
+       [
+        290.45,
+        "pen_on"
+       ],
+       [
+        324.27,
+        "pen_on"
+       ],
+       [
+        419.36,
+        "pen_on"
+       ],
+       [
+        461.33,
+        "pen_on"
+       ]
+      ],
+      "pen_on": [
+       [
+        26.91,
+        "pen_off_erase"
+       ],
+       [
+        278.65,
+        "pen_off_erase"
+       ],
+       [
+        294.78,
+        "pen_off_erase"
+       ]
+      ]
+     }
+    },
+    "talk_s": 291.02653720963576
+   },
+   {
+    "session": "20261129-012901_jaypal-patel",
+    "person": "jaypal-patel",
+    "duration_s": 225.5518,
+    "prompts_total": 15,
+    "prompts_used": 15,
+    "prompts_skipped": [],
+    "frame": {
+     "write": {
+      "frames": 195,
+      "hit": 146,
+      "no_hand": 11,
+      "seen": {
+       "none": 8,
+       "fist": 24,
+       "write": 146,
+       "next": 6
+      }
+     },
+     "prev": {
+      "frames": 104,
+      "hit": 42,
+      "no_hand": 21,
+      "seen": {
+       "none": 27,
+       "fist": 14,
+       "prev": 42
+      }
+     },
+     "pen_on": {
+      "frames": 151,
+      "hit": 119,
+      "no_hand": 10,
+      "seen": {
+       "none": 20,
+       "fist": 2,
+       "ok": 119
+      }
+     },
+     "pen_off": {
+      "frames": 150,
+      "hit": 123,
+      "no_hand": 23,
+      "seen": {
+       "none": 4,
+       "fist": 123
+      }
+     },
+     "next": {
+      "frames": 105,
+      "hit": 26,
+      "no_hand": 6,
+      "seen": {
+       "prev": 7,
+       "none": 36,
+       "next": 26,
+       "fist": 30
+      }
+     },
+     "talking": {
+      "frames_with_hand": 1433,
+      "shape_seen": 1080,
+      "by_shape": {
+       "prev": 17,
+       "next": 227,
+       "fist": 288,
+       "write": 379,
+       "ok": 169
+      }
+     }
+    },
+    "event": {
+     "prompts": {
+      "write": {
+       "n": 3,
+       "ok": 3,
+       "wrong_action": 0,
+       "latency_s": [
+        2.27,
+        2.56,
+        1.6
+       ]
+      },
+      "prev": {
+       "n": 3,
+       "ok": 2,
+       "wrong_action": 0,
+       "latency_s": [
+        2.4,
+        2.37
+       ]
+      },
+      "pen_on": {
+       "n": 3,
+       "ok": 3,
+       "wrong_action": 0,
+       "latency_s": [
+        3.97,
+        3.29,
+        3.25
+       ]
+      },
+      "pen_off": {
+       "n": 3,
+       "ok": 3,
+       "wrong_action": 0,
+       "latency_s": [
+        3.61,
+        3.79,
+        1.67
+       ]
+      },
+      "next": {
+       "n": 3,
+       "ok": 1,
+       "wrong_action": 1,
+       "latency_s": [
+        2.71
+       ]
+      }
+     },
+     "false_triggers": {
+      "pen_off": [
+       [
+        94.57,
+        "next"
+       ],
+       [
+        97.67,
+        "next"
+       ],
+       [
+        110.59,
+        "pen_on"
+       ],
+       [
+        148.37,
+        "pen_on"
+       ],
+       [
+        220.19,
+        "next"
+       ]
+      ],
+      "pen_on": [
+       [
+        52.69,
+        "pen_off_erase"
+       ],
+       [
+        94.57,
+        "next"
+       ],
+       [
+        97.67,
+        "next"
+       ],
+       [
+        131.26,
+        "pen_off_erase"
+       ],
+       [
+        143.68,
+        "pen_off_erase"
+       ],
+       [
+        220.19,
+        "next"
+       ]
+      ]
+     }
+    },
+    "talk_s": 138.52683735362996
+   },
+   {
+    "session": "20261211-182117_aaroh-verma",
+    "person": "aaroh-verma",
+    "duration_s": 25.3582,
+    "prompts_total": 1,
+    "prompts_used": 1,
+    "prompts_skipped": [],
+    "frame": {
+     "next": {
+      "frames": 34,
+      "hit": 0,
+      "no_hand": 0,
+      "seen": {
+       "none": 34
+      }
+     },
+     "talking": {
+      "frames_with_hand": 105,
+      "shape_seen": 2,
+      "by_shape": {
+       "ok": 2
+      }
+     }
+    },
+    "event": {
+     "prompts": {
+      "next": {
+       "n": 1,
+       "ok": 0,
+       "wrong_action": 0,
+       "latency_s": []
+      }
+     },
+     "false_triggers": {
+      "pen_off": [],
+      "pen_on": []
+     }
+    },
+    "talk_s": 18.637828975265016
+   }
+  ]
+ },
+ "model_A_hagrid": {
+  "per_session": [
+   {
+    "session": "20261128-222135_aaroh-verma",
+    "person": "aaroh-verma",
+    "duration_s": 230.3505,
+    "prompts_total": 15,
+    "prompts_used": 15,
+    "prompts_skipped": [],
+    "frame": {
+     "prev": {
+      "frames": 106,
+      "hit": 72,
+      "no_hand": 0,
+      "seen": {
+       "write": 12,
+       "none": 1,
+       "prev": 72,
+       "fist": 21
+      }
+     },
+     "pen_on": {
+      "frames": 151,
+      "hit": 116,
+      "no_hand": 0,
+      "seen": {
+       "none": 23,
+       "ok": 116,
+       "write": 10,
+       "fist": 1,
+       "prev": 1
+      }
+     },
+     "next": {
+      "frames": 105,
+      "hit": 67,
+      "no_hand": 0,
+      "seen": {
+       "write": 17,
+       "none": 8,
+       "fist": 11,
+       "next": 67,
+       "prev": 2
+      }
+     },
+     "pen_off": {
+      "frames": 149,
+      "hit": 116,
+      "no_hand": 0,
+      "seen": {
+       "ok": 8,
+       "none": 22,
+       "fist": 116,
+       "write": 2,
+       "prev": 1
+      }
+     },
+     "write": {
+      "frames": 194,
+      "hit": 140,
+      "no_hand": 1,
+      "seen": {
+       "prev": 39,
+       "write": 140,
+       "none": 12,
+       "next": 1,
+       "fist": 1
+      }
+     },
+     "talking": {
+      "frames_with_hand": 2146,
+      "shape_seen": 1254,
+      "by_shape": {
+       "prev": 142,
+       "next": 10,
+       "fist": 415,
+       "write": 559,
+       "ok": 128
+      }
+     }
+    },
+    "event": {
+     "prompts": {
+      "prev": {
+       "n": 3,
+       "ok": 3,
+       "wrong_action": 0,
+       "latency_s": [
+        2.41,
+        2.1,
+        2.44
+       ]
+      },
+      "pen_on": {
+       "n": 3,
+       "ok": 3,
+       "wrong_action": 0,
+       "latency_s": [
+        3.55,
+        3.75,
+        3.67
+       ]
+      },
+      "next": {
+       "n": 3,
+       "ok": 3,
+       "wrong_action": 0,
+       "latency_s": [
+        2.5,
+        2.31,
+        2.4
+       ]
+      },
+      "pen_off": {
+       "n": 3,
+       "ok": 3,
+       "wrong_action": 0,
+       "latency_s": [
+        3.7,
+        3.53,
+        3.29
+       ]
+      },
+      "write": {
+       "n": 3,
+       "ok": 3,
+       "wrong_action": 1,
+       "latency_s": [
+        2.15,
+        1.8,
+        1.83
+       ]
+      }
+     },
+     "false_triggers": {
+      "pen_off": [
+       [
+        14.19,
+        "pen_on"
+       ],
+       [
+        93.42,
+        "prev"
+       ],
+       [
+        96.46,
+        "prev"
+       ],
+       [
+        185.07,
+        "pen_on"
+       ]
+      ],
+      "pen_on": [
+       [
+        21.79,
+        "pen_off_erase"
+       ],
+       [
+        40.74,
+        "pen_off_erase"
+       ],
+       [
+        74.67,
+        "prev"
+       ],
+       [
+        76.78,
+        "pen_off_erase"
+       ],
+       [
+        93.42,
+        "prev"
+       ],
+       [
+        96.46,
+        "prev"
+       ],
+       [
+        181.44,
+        "prev"
+       ]
+      ]
+     }
+    },
+    "talk_s": 143.3336014617369
+   },
+   {
+    "session": "20261129-001318_kshiteesh-bharadwaj",
+    "person": "kshiteesh-bharadwaj",
+    "duration_s": 465.029,
+    "prompts_total": 30,
+    "prompts_used": 30,
+    "prompts_skipped": [],
+    "frame": {
+     "pen_on": {
+      "frames": 594,
+      "hit": 407,
+      "no_hand": 145,
+      "seen": {
+       "none": 40,
+       "ok": 407,
+       "next": 1,
+       "fist": 1
+      }
+     },
+     "next": {
+      "frames": 415,
+      "hit": 201,
+      "no_hand": 85,
+      "seen": {
+       "fist": 91,
+       "none": 26,
+       "next": 201,
+       "ok": 12
+      }
+     },
+     "pen_off": {
+      "frames": 594,
+      "hit": 460,
+      "no_hand": 90,
+      "seen": {
+       "fist": 460,
+       "none": 22,
+       "next": 3,
+       "write": 9,
+       "ok": 10
+      }
+     },
+     "prev": {
+      "frames": 415,
+      "hit": 285,
+      "no_hand": 30,
+      "seen": {
+       "none": 53,
+       "fist": 16,
+       "prev": 285,
+       "ok": 22,
+       "next": 1,
+       "write": 8
+      }
+     },
+     "write": {
+      "frames": 774,
+      "hit": 612,
+      "no_hand": 43,
+      "seen": {
+       "next": 7,
+       "none": 78,
+       "fist": 30,
+       "write": 612,
+       "ok": 4
+      }
+     },
+     "talking": {
+      "frames_with_hand": 5038,
+      "shape_seen": 3551,
+      "by_shape": {
+       "prev": 106,
+       "next": 531,
+       "fist": 776,
+       "write": 1221,
+       "ok": 917
+      }
+     }
+    },
+    "event": {
+     "prompts": {
+      "pen_on": {
+       "n": 6,
+       "ok": 5,
+       "wrong_action": 0,
+       "latency_s": [
+        4.06,
+        3.21,
+        3.06,
+        3.25,
+        3.02
+       ]
+      },
+      "next": {
+       "n": 6,
+       "ok": 5,
+       "wrong_action": 0,
+       "latency_s": [
+        3.01,
+        3.05,
+        2.2,
+        2.65,
+        1.94
+       ]
+      },
+      "pen_off": {
+       "n": 6,
+       "ok": 6,
+       "wrong_action": 0,
+       "latency_s": [
+        4.13,
+        3.47,
+        3.35,
+        3.43,
+        3.35,
+        3.23
+       ]
+      },
+      "prev": {
+       "n": 6,
+       "ok": 6,
+       "wrong_action": 1,
+       "latency_s": [
+        2.7,
+        2.2,
+        2.04,
+        2.45,
+        1.97,
+        2.2
+       ]
+      },
+      "write": {
+       "n": 6,
+       "ok": 6,
+       "wrong_action": 0,
+       "latency_s": [
+        1.75,
+        0.01,
+        1.5,
+        1.37,
+        1.41,
+        2.95
+       ]
+      }
+     },
+     "false_triggers": {
+      "pen_off": [
+       [
+        105.08,
+        "pen_on"
+       ],
+       [
+        158.59,
+        "pen_on"
+       ],
+       [
+        290.27,
+        "pen_on"
+       ],
+       [
+        296.91,
+        "pen_on"
+       ],
+       [
+        324.34,
+        "pen_on"
+       ],
+       [
+        341.58,
+        "next"
+       ],
+       [
+        419.36,
+        "pen_on"
+       ],
+       [
+        461.33,
+        "pen_on"
+       ]
+      ],
+      "pen_on": [
+       [
+        278.71,
+        "pen_off_erase"
+       ],
+       [
+        294.81,
+        "pen_off_erase"
+       ],
+       [
+        360.78,
+        "pen_off_erase"
+       ]
+      ]
+     }
+    },
+    "talk_s": 291.02653720963576
+   },
+   {
+    "session": "20261129-012901_jaypal-patel",
+    "person": "jaypal-patel",
+    "duration_s": 225.5518,
+    "prompts_total": 15,
+    "prompts_used": 15,
+    "prompts_skipped": [],
+    "frame": {
+     "write": {
+      "frames": 195,
+      "hit": 145,
+      "no_hand": 11,
+      "seen": {
+       "fist": 14,
+       "none": 13,
+       "prev": 5,
+       "write": 145,
+       "next": 6,
+       "ok": 1
+      }
+     },
+     "prev": {
+      "frames": 104,
+      "hit": 68,
+      "no_hand": 21,
+      "seen": {
+       "fist": 15,
+       "prev": 68
+      }
+     },
+     "pen_on": {
+      "frames": 151,
+      "hit": 123,
+      "no_hand": 10,
+      "seen": {
+       "none": 18,
+       "ok": 123
+      }
+     },
+     "pen_off": {
+      "frames": 150,
+      "hit": 124,
+      "no_hand": 23,
+      "seen": {
+       "prev": 1,
+       "fist": 124,
+       "none": 2
+      }
+     },
+     "next": {
+      "frames": 105,
+      "hit": 31,
+      "no_hand": 6,
+      "seen": {
+       "prev": 11,
+       "none": 44,
+       "fist": 13,
+       "next": 31
+      }
+     },
+     "talking": {
+      "frames_with_hand": 1433,
+      "shape_seen": 1173,
+      "by_shape": {
+       "prev": 148,
+       "next": 257,
+       "fist": 285,
+       "write": 284,
+       "ok": 199
+      }
+     }
+    },
+    "event": {
+     "prompts": {
+      "write": {
+       "n": 3,
+       "ok": 3,
+       "wrong_action": 0,
+       "latency_s": [
+        2.27,
+        2.56,
+        1.6
+       ]
+      },
+      "prev": {
+       "n": 3,
+       "ok": 3,
+       "wrong_action": 0,
+       "latency_s": [
+        2.41,
+        2.4,
+        2.37
+       ]
+      },
+      "pen_on": {
+       "n": 3,
+       "ok": 3,
+       "wrong_action": 0,
+       "latency_s": [
+        3.67,
+        3.29,
+        3.18
+       ]
+      },
+      "pen_off": {
+       "n": 3,
+       "ok": 3,
+       "wrong_action": 0,
+       "latency_s": [
+        3.61,
+        3.71,
+        1.67
+       ]
+      },
+      "next": {
+       "n": 3,
+       "ok": 2,
+       "wrong_action": 0,
+       "latency_s": [
+        2.89,
+        2.71
+       ]
+      }
+     },
+     "false_triggers": {
+      "pen_off": [
+       [
+        93.3,
+        "next"
+       ],
+       [
+        97.58,
+        "next"
+       ],
+       [
+        110.59,
+        "pen_on"
+       ],
+       [
+        148.37,
+        "pen_on"
+       ],
+       [
+        220.19,
+        "next"
+       ]
+      ],
+      "pen_on": [
+       [
+        52.62,
+        "pen_off_erase"
+       ],
+       [
+        93.3,
+        "next"
+       ],
+       [
+        97.58,
+        "next"
+       ],
+       [
+        131.26,
+        "pen_off_erase"
+       ],
+       [
+        143.74,
+        "pen_off_erase"
+       ],
+       [
+        220.19,
+        "next"
+       ]
+      ]
+     }
+    },
+    "talk_s": 138.52683735362996
+   },
+   {
+    "session": "20261211-182117_aaroh-verma",
+    "person": "aaroh-verma",
+    "duration_s": 25.3582,
+    "prompts_total": 1,
+    "prompts_used": 1,
+    "prompts_skipped": [],
+    "frame": {
+     "next": {
+      "frames": 34,
+      "hit": 0,
+      "no_hand": 0,
+      "seen": {
+       "none": 34
+      }
+     },
+     "talking": {
+      "frames_with_hand": 105,
+      "shape_seen": 0,
+      "by_shape": {}
+     }
+    },
+    "event": {
+     "prompts": {
+      "next": {
+       "n": 1,
+       "ok": 0,
+       "wrong_action": 0,
+       "latency_s": []
+      }
+     },
+     "false_triggers": {
+      "pen_off": [],
+      "pen_on": []
+     }
+    },
+    "talk_s": 18.637828975265016
+   }
+  ],
+  "mcnemar_vs_rules": {
+   "model_only": 2,
+   "rules_only": 0,
+   "p": 0.5
+  }
+ },
+ "model_B_hagrid_plus_own_val": {
+  "per_session": [
+   {
+    "session": "20261128-222135_aaroh-verma",
+    "person": "aaroh-verma",
+    "duration_s": 230.3505,
+    "prompts_total": 15,
+    "prompts_used": 15,
+    "prompts_skipped": [],
+    "frame": {
+     "prev": {
+      "frames": 106,
+      "hit": 18,
+      "no_hand": 0,
+      "seen": {
+       "write": 30,
+       "none": 44,
+       "prev": 18,
+       "fist": 14
+      }
+     },
+     "pen_on": {
+      "frames": 151,
+      "hit": 116,
+      "no_hand": 0,
+      "seen": {
+       "none": 33,
+       "ok": 116,
+       "write": 2
+      }
+     },
+     "next": {
+      "frames": 105,
+      "hit": 66,
+      "no_hand": 0,
+      "seen": {
+       "none": 20,
+       "fist": 3,
+       "next": 66,
+       "write": 15,
+       "prev": 1
+      }
+     },
+     "pen_off": {
+      "frames": 149,
+      "hit": 26,
+      "no_hand": 0,
+      "seen": {
+       "ok": 13,
+       "none": 49,
+       "write": 61,
+       "fist": 26
+      }
+     },
+     "write": {
+      "frames": 194,
+      "hit": 154,
+      "no_hand": 1,
+      "seen": {
+       "none": 36,
+       "write": 154,
+       "ok": 1,
+       "prev": 2
+      }
+     },
+     "talking": {
+      "frames_with_hand": 2146,
+      "shape_seen": 795,
+      "by_shape": {
+       "prev": 41,
+       "next": 11,
+       "fist": 27,
+       "write": 610,
+       "ok": 106
+      }
+     }
+    },
+    "event": {
+     "prompts": {
+      "prev": {
+       "n": 3,
+       "ok": 1,
+       "wrong_action": 0,
+       "latency_s": [
+        3.15
+       ]
+      },
+      "pen_on": {
+       "n": 3,
+       "ok": 3,
+       "wrong_action": 0,
+       "latency_s": [
+        2.89,
+        3.68,
+        3.67
+       ]
+      },
+      "next": {
+       "n": 3,
+       "ok": 3,
+       "wrong_action": 0,
+       "latency_s": [
+        2.5,
+        2.31,
+        2.4
+       ]
+      },
+      "pen_off": {
+       "n": 3,
+       "ok": 0,
+       "wrong_action": 0,
+       "latency_s": []
+      },
+      "write": {
+       "n": 3,
+       "ok": 3,
+       "wrong_action": 0,
+       "latency_s": [
+        2.15,
+        0.02,
+        1.83
+       ]
+      }
+     },
+     "false_triggers": {
+      "pen_off": [
+       [
+        14.13,
+        "pen_on"
+       ],
+       [
+        186.38,
+        "pen_on"
+       ]
+      ],
+      "pen_on": []
+     }
+    },
+    "talk_s": 143.3336014617369
+   },
+   {
+    "session": "20261129-001318_kshiteesh-bharadwaj",
+    "person": "kshiteesh-bharadwaj",
+    "duration_s": 465.029,
+    "prompts_total": 30,
+    "prompts_used": 30,
+    "prompts_skipped": [],
+    "frame": {
+     "pen_on": {
+      "frames": 594,
+      "hit": 402,
+      "no_hand": 145,
+      "seen": {
+       "none": 45,
+       "ok": 402,
+       "prev": 1,
+       "next": 1
+      }
+     },
+     "next": {
+      "frames": 415,
+      "hit": 105,
+      "no_hand": 85,
+      "seen": {
+       "fist": 86,
+       "none": 131,
+       "next": 105,
+       "ok": 4,
+       "write": 4
+      }
+     },
+     "pen_off": {
+      "frames": 594,
+      "hit": 450,
+      "no_hand": 90,
+      "seen": {
+       "fist": 450,
+       "write": 7,
+       "none": 41,
+       "next": 2,
+       "ok": 4
+      }
+     },
+     "prev": {
+      "frames": 415,
+      "hit": 284,
+      "no_hand": 30,
+      "seen": {
+       "none": 76,
+       "ok": 11,
+       "next": 3,
+       "prev": 284,
+       "write": 5,
+       "fist": 6
+      }
+     },
+     "write": {
+      "frames": 774,
+      "hit": 526,
+      "no_hand": 43,
+      "seen": {
+       "fist": 10,
+       "none": 137,
+       "next": 53,
+       "write": 526,
+       "ok": 5
+      }
+     },
+     "talking": {
+      "frames_with_hand": 5038,
+      "shape_seen": 2711,
+      "by_shape": {
+       "prev": 117,
+       "next": 68,
+       "fist": 560,
+       "write": 1080,
+       "ok": 886
+      }
+     }
+    },
+    "event": {
+     "prompts": {
+      "pen_on": {
+       "n": 6,
+       "ok": 5,
+       "wrong_action": 0,
+       "latency_s": [
+        3.97,
+        3.18,
+        3.06,
+        3.28,
+        3.18
+       ]
+      },
+      "next": {
+       "n": 6,
+       "ok": 2,
+       "wrong_action": 0,
+       "latency_s": [
+        2.65,
+        1.94
+       ]
+      },
+      "pen_off": {
+       "n": 6,
+       "ok": 6,
+       "wrong_action": 0,
+       "latency_s": [
+        4.23,
+        3.43,
+        3.55,
+        3.43,
+        3.35,
+        3.23
+       ]
+      },
+      "prev": {
+       "n": 6,
+       "ok": 6,
+       "wrong_action": 1,
+       "latency_s": [
+        2.63,
+        2.23,
+        2.04,
+        2.45,
+        2.01,
+        2.2
+       ]
+      },
+      "write": {
+       "n": 6,
+       "ok": 5,
+       "wrong_action": 1,
+       "latency_s": [
+        5.25,
+        0.01,
+        1.0,
+        1.07,
+        1.51,
+        2.55
+       ]
+      }
+     },
+     "false_triggers": {
+      "pen_off": [
+       [
+        105.05,
+        "pen_on"
+       ],
+       [
+        158.66,
+        "pen_on"
+       ],
+       [
+        206.47,
+        "prev"
+       ],
+       [
+        290.31,
+        "pen_on"
+       ],
+       [
+        297.08,
+        "pen_on"
+       ],
+       [
+        324.34,
+        "pen_on"
+       ],
+       [
+        419.36,
+        "pen_on"
+       ],
+       [
+        461.3,
+        "pen_on"
+       ]
+      ],
+      "pen_on": [
+       [
+        278.74,
+        "pen_off_erase"
+       ]
+      ]
+     }
+    },
+    "talk_s": 291.02653720963576
+   },
+   {
+    "session": "20261129-012901_jaypal-patel",
+    "person": "jaypal-patel",
+    "duration_s": 225.5518,
+    "prompts_total": 15,
+    "prompts_used": 15,
+    "prompts_skipped": [],
+    "frame": {
+     "write": {
+      "frames": 195,
+      "hit": 143,
+      "no_hand": 11,
+      "seen": {
+       "fist": 7,
+       "none": 28,
+       "write": 143,
+       "next": 6
+      }
+     },
+     "prev": {
+      "frames": 104,
+      "hit": 34,
+      "no_hand": 21,
+      "seen": {
+       "fist": 12,
+       "none": 37,
+       "prev": 34
+      }
+     },
+     "pen_on": {
+      "frames": 151,
+      "hit": 67,
+      "no_hand": 10,
+      "seen": {
+       "none": 74,
+       "ok": 67
+      }
+     },
+     "pen_off": {
+      "frames": 150,
+      "hit": 68,
+      "no_hand": 23,
+      "seen": {
+       "prev": 2,
+       "fist": 68,
+       "write": 52,
+       "none": 5
+      }
+     },
+     "next": {
+      "frames": 105,
+      "hit": 32,
+      "no_hand": 6,
+      "seen": {
+       "none": 60,
+       "prev": 7,
+       "next": 32
+      }
+     },
+     "talking": {
+      "frames_with_hand": 1433,
+      "shape_seen": 847,
+      "by_shape": {
+       "prev": 24,
+       "next": 213,
+       "fist": 127,
+       "write": 355,
+       "ok": 128
+      }
+     }
+    },
+    "event": {
+     "prompts": {
+      "write": {
+       "n": 3,
+       "ok": 3,
+       "wrong_action": 0,
+       "latency_s": [
+        2.27,
+        2.56,
+        1.6
+       ]
+      },
+      "prev": {
+       "n": 3,
+       "ok": 2,
+       "wrong_action": 0,
+       "latency_s": [
+        2.4,
+        2.37
+       ]
+      },
+      "pen_on": {
+       "n": 3,
+       "ok": 1,
+       "wrong_action": 0,
+       "latency_s": [
+        3.97
+       ]
+      },
+      "pen_off": {
+       "n": 3,
+       "ok": 2,
+       "wrong_action": 0,
+       "latency_s": [
+        3.61,
+        3.85
+       ]
+      },
+      "next": {
+       "n": 3,
+       "ok": 2,
+       "wrong_action": 1,
+       "latency_s": [
+        2.89,
+        2.65
+       ]
+      }
+     },
+     "false_triggers": {
+      "pen_off": [
+       [
+        97.58,
+        "next"
+       ],
+       [
+        220.19,
+        "next"
+       ]
+      ],
+      "pen_on": [
+       [
+        97.58,
+        "next"
+       ],
+       [
+        131.26,
+        "pen_off_erase"
+       ],
+       [
+        220.19,
+        "next"
+       ]
+      ]
+     }
+    },
+    "talk_s": 138.52683735362996
+   },
+   {
+    "session": "20261211-182117_aaroh-verma",
+    "person": "aaroh-verma",
+    "duration_s": 25.3582,
+    "prompts_total": 1,
+    "prompts_used": 1,
+    "prompts_skipped": [],
+    "frame": {
+     "next": {
+      "frames": 34,
+      "hit": 0,
+      "no_hand": 0,
+      "seen": {
+       "none": 34
+      }
+     },
+     "talking": {
+      "frames_with_hand": 105,
+      "shape_seen": 2,
+      "by_shape": {
+       "prev": 1,
+       "fist": 1
+      }
+     }
+    },
+    "event": {
+     "prompts": {
+      "next": {
+       "n": 1,
+       "ok": 0,
+       "wrong_action": 0,
+       "latency_s": []
+      }
+     },
+     "false_triggers": {
+      "pen_off": [],
+      "pen_on": []
+     }
+    },
+    "talk_s": 18.637828975265016
+   }
+  ],
+  "mcnemar_vs_rules": {
+   "model_only": 1,
+   "rules_only": 12,
+   "p": 0.00341796875
+  }
+ }
+}
