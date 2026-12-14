@@ -48,4 +48,4 @@ The test data is our own: sessions recorded with our web and desktop recorders, 
 
 ## Credits
 
-Landmarks: Google MediaPipe. Training data: HaGRID. The pen-writing rule is adapted from the idea in the open-source Gesture_drawing project by Suhani Patel (reimplemented, not copied).
+Landmarks: Google MediaPipe. Training data: HaGRID.
