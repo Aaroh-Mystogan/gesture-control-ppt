@@ -1,0 +1,25 @@
+# Python / tooling
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Public datasets: download separately (see README), not redistributed here
+data/
+
+# PRIVATE: videos/landmarks of real people (consent covers the project only)
+recordings/
+own_data/
+logs/
+debug/
+
+# Large or scratch files not needed to reproduce the report
+models/motion_v2_rf.joblib
+models/candidates/
+results/compare_all.json
+*_log.txt
+*.pdf
+
+# Local tooling
+make_history.py
+publish_to_github.bat
